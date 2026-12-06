@@ -26,7 +26,10 @@ A structured, hands-on 3-month sprint to build job-ready **Machine Learning Engi
 | --- | --- | --- | --- |
 | Day 1 | Python basics: variables, loops, conditionals, `def`, `None` handling, f-strings | [`Day-1/`](./Day-1) | Done |
 | Day 2 | Dictionaries, frequency counting, list comprehensions, CSV handling | [`Day-2/`](./Day-2) | Done |
-| Day 3 | Error handling (`try/except`), `lambda`, OOP basics (`class` & `__init__`) | `Day-3/` | Up Next |
+| Day 3 | Error handling (`try/except`) and OOP basics (`class`, `__init__`, methods) | [`Day-3/`](./Day-3) | Done |
+| Day 4 | Combined `SmartSensor` class with raw string parsing & error tracking | [`Day-4/`](./Day-4) | Done |
+| Day 5 | NumPy 1D/2D arrays, boolean filtering, slicing, and Pandas basics | [`Day-5/`](./Day-5) | Done |
+| Day 6 | Pandas data cleaning (`NaN`, duplicates, type fixes) on messy datasets | `Day-6/` | Up Next |
 
 ## Setup
 
