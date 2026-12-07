@@ -1,0 +1,16 @@
+import pandas as pd
+
+df=pd.read_csv("Day-6/data_dasar.csv")
+#mencetak sebelum membersihkan
+print(df.isna().sum())
+print(df.duplicated().sum())
+#menghapus duplikat 
+df=df.drop_duplicates()
+df['irradiance']=pd.to_numeric(df['irradiance'], errors='coerce')
+df=df[df['irradiance'] >= 0].copy()
+df=df.dropna(subset=['irradiance'])
+
+df['suhu']=df['suhu'].fillna(df["suhu"].median())
+df["kelembapan"]=df["kelembapan"].fillna(df["kelembapan"].median())
+
+print(df)
