@@ -9,7 +9,7 @@ df=df.drop_duplicates()
 df['irradiance']=pd.to_numeric(df['irradiance'], errors='coerce')
 df=df[df['irradiance'] >= 0].copy()
 df=df.dropna(subset=['irradiance'])
-
+#mengisi NaN dengan median pada masing-masing kolomnya
 df['suhu']=df['suhu'].fillna(df["suhu"].median())
 df["kelembapan"]=df["kelembapan"].fillna(df["kelembapan"].median())
 
